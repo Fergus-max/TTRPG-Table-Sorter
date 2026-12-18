@@ -11,9 +11,9 @@ A sorter I created for ttrpg sessions for my society. Also partly as a lesson in
   The sorter is written in Javascript and needs to be manually ported into a given sheet via the following steps:
   1. In the Google Form you want to evaluate, generate a linked Google Sheet.
   2. In the Google Sheet, click Extensions in the ribbon, then open AppsScript.
-  3. There should be a .gs file open with some sample code, which you should replace with the SESSIONSELECTOR code.
+  3. There should be a .gs file open with some sample code, which you should replace with the sorter code.
   4. Save by pressing the floppy disc icon, then refresh the Google Sheets page.
-  5. SESSIONSELECTOR can now be accessed via the Session Selector ribbon tab. (You may need to allow the program access.)
+  5. The sorter can now be accessed via the Session Selector ribbon tab. (You may need to allow the program access.)
  * 
  * Instructions: 
  * There are two ways of using this program. The first way is reccommended as it provides a better UI but the second is an option. Don't try and use both at the same time.
@@ -22,7 +22,7 @@ A sorter I created for ttrpg sessions for my society. Also partly as a lesson in
  * 
  * RULES OF USAGE:
  * 1. All of the tiered preference questions (eg. 1st pref, 2nd pref...) should begin with the ordinal number (eg. 1st, 2nd...) and have the word "preference" or "preferences" within them. In addition, no other question may have either of these words.
- * 2. No preference question option should have a comma inside. (eg. "Niko's table 12-5pm" is acceptable but "Niko's table, 12-5pm" is not.)
+ * 2. No preference question option should have a comma inside. (eg. "Fergus' table 12-5pm" is acceptable but "Fergus' table, 12-5pm" is not.)
  * 3. There should only be one "checkboxes" style preferences question. (ie. "Remaining preferences?")
  * 4. Two players should never share a name, nor should two sessions.
  * 5. This program is not intended for use with more than 10000 sessions or players.
